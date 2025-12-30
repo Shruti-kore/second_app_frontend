@@ -1,0 +1,11 @@
+*{
+  padding:0;
+  margin:0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+  width:100%;
+  height:100vh;
+  background:rgb(176, 210, 223);
+}
